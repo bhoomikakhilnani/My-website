@@ -2,9 +2,33 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anandwan Health Companion</title>
 
 <style>
+@media (max-width: 600px) {
+
+  .card {
+    width: 95%;
+  }
+
+  button {
+    width: 90%;   /* full width on mobile */
+    margin: 6px 0;
+  }
+
+  header {
+    font-size: 18px;
+  }
+
+  img {
+    width: 60px;
+  }
+
+  .info {
+    font-size: 14px;
+  }
+}
 body {
   font-family: Arial;
   margin: 0;
@@ -22,8 +46,28 @@ body {
 
 /* HEADER */
 header {
-  font-size: 24px;
+  font-size: 20px;
+  padding: 10px;
+}
+
+.info {
+  background: rgba(0, 0, 0, 0.4);   /* transparent dark */
+  backdrop-filter: blur(10px);      /* glass blur effect */
+  -webkit-backdrop-filter: blur(10px); /* for Safari */
+  
   padding: 15px;
+  border-radius: 12px;
+  margin-top: 12px;
+  
+  border: 1px solid rgba(255, 255, 255, 0.2); /* soft border */
+  
+  color: white;
+}
+.info {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.info + .info {
+  margin-top: 9px;
 }
 
 /* CARD (TRANSPARENT) */
@@ -31,22 +75,22 @@ header {
   padding: 15px;
   margin: 15px auto;
   width: 70%;
+  max-width: 500px;   /* limits size on laptop */
+  min-width: 280px;   /* good for mobile */
   cursor: pointer;
 }
 
-/* BUTTON SMALLER */
 button {
-  width: 40%;
-  padding: 8px;
+  width: 45%;   /* laptop: side-by-side */
+  padding: 10px;
   margin: 8px;
-  font-size: 16.5px;
+  font-size: 16px;
   border-radius: 10px;
   border: none;
   background: #ee0255;
   color: white;
   cursor: pointer;
 }
-
 .back {
   background: gray;
 }
@@ -58,13 +102,7 @@ img {
 }
 
 /* TEXT BOX COMPACT */
-.info {
-  background: rgba(0,0,0,0.5);
-  padding: 10px;
-  border-radius: 8px;
-  margin-top: 8px;
-  font-size: 16px;
-}
+
 </style>
 </head>
 
